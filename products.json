@@ -38,5 +38,53 @@
     "variant_id": "48343291527412",
     "in_stock_qty": 15,
     "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-TRAVEL100-10L-BLK",
+    "name": "Forclaz Travel 100 10L Foldable Pocket Backpack - Black",
+    "handle": "travel-100-10l-foldable-pocket-backpack",
+    "variant_id": "47837714972916",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-TRAVEL100-10L-BLU",
+    "name": "Forclaz Travel 100 10L Foldable Pocket Backpack - Slate Blue",
+    "handle": "travel-100-10l-foldable-pocket-backpack",
+    "variant_id": "48556768428276",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "CORENGTH-AB-WHEEL-100-BLK",
+    "name": "Corength Weight Training Ab Roller Wheel 100 - Black",
+    "handle": "weight-training-ab-wheel-100",
+    "variant_id": "47823367241972",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-FLASK100-08L-BLU",
+    "name": "Quechua 0.8L Ecozen Sports Water Bottle with Screw Cap - Blue",
+    "handle": "0-8-l-ecozen-r-water-flask-100-with-screw-cap-for-hiking",
+    "variant_id": "47839033327860",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "CORENGTH-HANDGRIP-11KG-YLW",
+    "name": "Corength 11kg Light-Resistance Hand Grip Strengthener - Yellow",
+    "handle": "11-kg-light-resistance-weight-training-handgrip-yellow",
+    "variant_id": "48035140763892",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "CORENGTH-BAND-5KG-BLU",
+    "name": "Corength 5kg Elastic Resistance Training Band - Blue",
+    "handle": "weight-training-band-5-kg-blue-1",
+    "variant_id": "48556794577140",
+    "in_stock_qty": 15,
+    "active": true
   }
 ]
