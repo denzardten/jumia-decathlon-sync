@@ -1,0 +1,25 @@
+name: Decathlon Junction Mall Stock Sync
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Every hour
+  workflow_dispatch:     # Allow manual runs from GitHub UI/CLI
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Junction Mall -> Jumia stock sync
+        env:
+          JUMIA_CLIENT_ID: ${{ secrets.JUMIA_CLIENT_ID }}
+          JUMIA_REFRESH_TOKEN: ${{ secrets.JUMIA_REFRESH_TOKEN }}
+          JUMIA_SHOP_ID: ${{ secrets.JUMIA_SHOP_ID }}
+        run: python sync_stock.py
