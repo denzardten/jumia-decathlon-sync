@@ -1,0 +1,42 @@
+[
+  {
+    "sellerSku": "QUECHUA-ARPENAZ-10L-BLU",
+    "name": "Quechua Arpenaz 50 10L - Dark Blue",
+    "handle": "hiking-backpack-10-l-arpenaz-50",
+    "variant_id": "67705369723124",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-ARPENAZ-10L-PUR",
+    "name": "Quechua Arpenaz 50 10L - Purple",
+    "handle": "hiking-backpack-10-l-arpenaz-50",
+    "variant_id": "68351858311412",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-ARPENAZ-10L-BLK",
+    "name": "Quechua Arpenaz 50 10L - Black",
+    "handle": "hiking-backpack-10-l-arpenaz-50",
+    "variant_id": "47838908252404",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-ARPENAZ-10L-GRN",
+    "name": "Quechua Arpenaz 50 10L - Ash Green",
+    "handle": "hiking-backpack-10-l-arpenaz-50",
+    "variant_id": "47838908285172",
+    "in_stock_qty": 15,
+    "active": true
+  },
+  {
+    "sellerSku": "QUECHUA-ARPENAZ-10L-BGE",
+    "name": "Quechua Arpenaz 50 10L - Ash Beige",
+    "handle": "hiking-backpack-10-l-arpenaz-50",
+    "variant_id": "48343291527412",
+    "in_stock_qty": 15,
+    "active": true
+  }
+]
