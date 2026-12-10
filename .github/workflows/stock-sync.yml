@@ -22,4 +22,6 @@ jobs:
           JUMIA_CLIENT_ID: ${{ secrets.JUMIA_CLIENT_ID }}
           JUMIA_REFRESH_TOKEN: ${{ secrets.JUMIA_REFRESH_TOKEN }}
           JUMIA_SHOP_ID: ${{ secrets.JUMIA_SHOP_ID }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python sync_stock.py

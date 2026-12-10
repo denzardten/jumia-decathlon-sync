@@ -9,6 +9,26 @@ import urllib.request
 CLIENT_ID = os.environ["JUMIA_CLIENT_ID"]
 REFRESH_TOKEN = os.environ["JUMIA_REFRESH_TOKEN"]
 SHOP_ID = os.environ["JUMIA_SHOP_ID"]
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
+TG_CHAT_ID = os.environ.get("TG_CHAT_ID", "")
+
+
+def send_telegram(text):
+    if not TG_BOT_TOKEN or not TG_CHAT_ID:
+        return
+    url = f"https://api.telegram.org/bot{TG_BOT_TOKEN}/sendMessage"
+    data = urllib.parse.urlencode({
+        "chat_id": TG_CHAT_ID,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": "true",
+    }).encode("utf-8")
+    try:
+        req = urllib.request.Request(url, data=data, method="POST")
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            resp.read()
+    except Exception as e:
+        print(f"Telegram send error: {e}")
 
 
 def get_token():
@@ -119,17 +139,22 @@ def main():
 
     updates = []
     errors = 0
+    lines = []
     for idx, item in enumerate(items):
         if idx > 0:
             time.sleep(2)
         sku = item["sellerSku"]
+        label = item.get("name", sku)
         status_text, target_qty = check_junction_mall_stock(
             item["handle"], item["variant_id"], item.get("in_stock_qty", 15)
         )
         print(f"{sku}: Junction Mall = '{status_text}' -> target = {target_qty}")
         if target_qty is None:
             errors += 1
+            lines.append(f"⚠️ <b>{label}</b>: {status_text}")
             continue
+        icon = "❌" if target_qty == 0 else ("🟡" if target_qty < 15 else "✅")
+        lines.append(f"{icon} <b>{label}</b>: {status_text} (Jumia → {target_qty})")
         if sku in jumia_vars:
             cur_stock = jumia_vars[sku]["stock"]
             if cur_stock != target_qty:
@@ -139,6 +164,7 @@ def main():
                     "stock": target_qty,
                 })
 
+    feed_summary = "No Jumia updates needed"
     if updates:
         print(f"Submitting {len(updates)} stock update(s) to Jumia...")
         payload = {"shopId": SHOP_ID, "products": updates}
@@ -152,6 +178,7 @@ def main():
             res = json.loads(resp.read().decode("utf-8"))
         print("Feed response:", res)
         feed_id = res.get("feedId") or res.get("id")
+        feed_summary = f"Submitted {len(updates)} SKU(s)"
         if feed_id:
             for _ in range(10):
                 time.sleep(2)
@@ -159,10 +186,17 @@ def main():
                 with urllib.request.urlopen(s_req, timeout=20) as s_resp:
                     feed_data = json.loads(s_resp.read().decode("utf-8"))
                 if feed_data.get("status") in ["COMPLETED", "PROCESSED", "SUCCESS", "FAILED", "REJECTED"]:
-                    print("Feed status:", feed_data.get("status"), f"({feed_data.get('completed')}/{feed_data.get('total')})")
+                    st = feed_data.get("status")
+                    comp = feed_data.get("completed")
+                    tot = feed_data.get("total")
+                    print("Feed status:", st, f"({comp}/{tot})")
+                    feed_summary = f"Jumia Feed: {st} ({comp}/{tot})"
                     break
     else:
         print("No stock changes needed on Jumia.")
+
+    header = f"🛍️ <b>Decathlon Junction Mall Stock Sync</b>\nChecked: {len(items)} | {feed_summary}\n\n"
+    send_telegram(header + "\n".join(lines))
 
     if errors == len(items):
         raise SystemExit("All Decathlon checks failed (possible rate limit).")
