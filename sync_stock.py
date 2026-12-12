@@ -139,10 +139,11 @@ def main():
 
     updates = []
     errors = 0
-    lines = []
+    in_stock_cnt = 0
+    alert_lines = []
     for idx, item in enumerate(items):
         if idx > 0:
-            time.sleep(2)
+            time.sleep(0.5)
         sku = item["sellerSku"]
         label = item.get("name", sku)
         status_text, target_qty = check_junction_mall_stock(
@@ -151,10 +152,14 @@ def main():
         print(f"{sku}: Junction Mall = '{status_text}' -> target = {target_qty}")
         if target_qty is None:
             errors += 1
-            lines.append(f"⚠️ <b>{label}</b>: {status_text}")
+            alert_lines.append(f"⚠️ <b>{label}</b>: {status_text}")
             continue
-        icon = "❌" if target_qty == 0 else ("🟡" if target_qty < 15 else "✅")
-        lines.append(f"{icon} <b>{label}</b>: {status_text} (Jumia → {target_qty})")
+        if target_qty == 0:
+            alert_lines.append(f"❌ <b>{label}</b>: {status_text} (Jumia → 0)")
+        elif target_qty < 15:
+            alert_lines.append(f"🟡 <b>{label}</b>: {status_text} (Jumia → {target_qty})")
+        else:
+            in_stock_cnt += 1
         if sku in jumia_vars:
             cur_stock = jumia_vars[sku]["stock"]
             if cur_stock != target_qty:
@@ -195,8 +200,13 @@ def main():
     else:
         print("No stock changes needed on Jumia.")
 
-    header = f"🛍️ <b>Decathlon Junction Mall Stock Sync</b>\nChecked: {len(items)} | {feed_summary}\n\n"
-    send_telegram(header + "\n".join(lines))
+    header = (
+        f"🛍️ <b>Decathlon Junction Mall Stock Sync</b>\n"
+        f"Checked: {len(items)} | ✅ In stock: {in_stock_cnt} | Alerts: {len(alert_lines)}\n"
+        f"{feed_summary}\n"
+    )
+    body = ("\n" + "\n".join(alert_lines[:35])) if alert_lines else "\nAll items healthy & in stock."
+    send_telegram((header + body)[:3900])
 
     if errors == len(items):
         raise SystemExit("All Decathlon checks failed (possible rate limit).")
