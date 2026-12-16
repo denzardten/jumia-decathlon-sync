@@ -1,16 +1,21 @@
 import json
 import os
 import re
+import smtplib
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from email.mime.text import MIMEText
 
 CLIENT_ID = os.environ["JUMIA_CLIENT_ID"]
 REFRESH_TOKEN = os.environ["JUMIA_REFRESH_TOKEN"]
 SHOP_ID = os.environ["JUMIA_SHOP_ID"]
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 TG_CHAT_ID = os.environ.get("TG_CHAT_ID", "")
+SMTP_USER = os.environ.get("SMTP_USER", "")
+SMTP_PASS = os.environ.get("SMTP_PASS", "")
+ALERT_EMAIL = os.environ.get("ALERT_EMAIL", "")
 
 
 def send_telegram(text):
@@ -29,6 +34,90 @@ def send_telegram(text):
             resp.read()
     except Exception as e:
         print(f"Telegram send error: {e}")
+
+
+def send_email(subject, html_body):
+    if not SMTP_USER or not SMTP_PASS or not ALERT_EMAIL:
+        return
+    msg = MIMEText(html_body, "html", "utf-8")
+    msg["Subject"] = subject
+    msg["From"] = SMTP_USER
+    msg["To"] = ALERT_EMAIL
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as srv:
+            srv.login(SMTP_USER, SMTP_PASS)
+            srv.sendmail(SMTP_USER, [e.strip() for e in ALERT_EMAIL.split(",")], msg.as_string())
+        print(f"Sent order alert email to {ALERT_EMAIL}")
+    except Exception as e:
+        print(f"Email send error: {e}")
+
+
+def check_pending_orders(headers, cost_map):
+    url = "https://vendor-api.jumia.com/orders?status=PENDING&size=50"
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            orders = json.loads(resp.read().decode("utf-8")).get("orders", [])
+    except Exception as e:
+        print(f"Order check error: {e}")
+        return
+
+    if not orders:
+        print("No PENDING Jumia orders.")
+        return
+
+    tg_lines = [f"🚨 <b>{len(orders)} PENDING JUMIA ORDER(S)</b>\n"]
+    html_rows = []
+    tot_payout = 0.0
+    tot_cost = 0.0
+
+    for o in orders:
+        oid = o["id"]
+        num = o["number"]
+        since = o.get("pendingSince") or "?"
+        try:
+            i_req = urllib.request.Request(f"https://vendor-api.jumia.com/orders/items?orderId={oid}", headers=headers)
+            with urllib.request.urlopen(i_req, timeout=20) as i_resp:
+                blocks = json.loads(i_resp.read().decode("utf-8"))
+        except Exception:
+            blocks = []
+
+        for b in blocks:
+            for it in b.get("items", []):
+                prod = it.get("product", {})
+                sku = prod.get("sellerSku", "")
+                name = prod.get("name", sku)
+                price = float(it.get("itemPriceLocal") or 0)
+                est_payout = max(0.0, price * 0.80 - 8.01)
+                cost = cost_map.get(sku)
+                if cost is not None:
+                    est_profit = est_payout - cost - 0.80
+                    tot_cost += cost
+                    cost_str = f"GHS {cost:.2f}"
+                    prof_str = f"~GHS {est_profit:.2f}"
+                else:
+                    cost_str = "N/A"
+                    prof_str = "N/A"
+                tot_payout += est_payout
+                tg_lines.append(
+                    f"• <b>#{num}</b> ({since}) — {name}\n"
+                    f"  Sell: GHS {price:.2f} | Cost: {cost_str} | Est. Payout: ~GHS {est_payout:.2f} | Profit (pre-T&T): {prof_str}"
+                )
+                html_rows.append(
+                    f"<tr><td><b>#{num}</b> ({since})</td><td>{name}<br/><small>{sku}</small></td>"
+                    f"<td>GHS {price:.2f}</td><td>{cost_str}</td><td>~GHS {est_payout:.2f}</td><td><b>{prof_str}</b></td></tr>"
+                )
+
+    send_telegram("\n".join(tg_lines)[:3900])
+    if html_rows:
+        html = (
+            f"<h3>New Pending Jumia Orders ({len(orders)})</h3>"
+            f"<table border='1' cellpadding='6' cellspacing='0' style='border-collapse:collapse;font-family:Arial,sans-serif;font-size:13px;'>"
+            f"<tr style='background:#f3f4f6;'><th>Order</th><th>Item</th><th>Jumia Price</th><th>Decathlon Cost</th><th>Est. Payout</th><th>Est. Profit (pre-T&T)</th></tr>"
+            + "".join(html_rows) +
+            f"</table><p><small>Estimated payout uses ~20% Jumia fee + GHS 8.01 shipping fee and GHS 0.80 polymailer (before T&amp;T/printing).</small></p>"
+        )
+        send_email(f"New Jumia Order Alert ({len(orders)} Pending)", html)
 
 
 def get_token():
@@ -136,6 +225,9 @@ def main():
 
     jumia_vars = fetch_all_jumia_variations(headers)
     print(f"Loaded {len(jumia_vars)} variations from Jumia catalog.")
+
+    cost_map = {x["sellerSku"]: float(x["cost_ghs"]) for x in items if "cost_ghs" in x}
+    check_pending_orders(headers, cost_map)
 
     updates = []
     errors = 0

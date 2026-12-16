@@ -5,7 +5,8 @@
     "handle": "hiking-backpack-10-l-arpenaz-50",
     "variant_id": "67705369723124",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "QUECHUA-ARPENAZ-10L-PUR",
@@ -13,7 +14,8 @@
     "handle": "hiking-backpack-10-l-arpenaz-50",
     "variant_id": "68351858311412",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "QUECHUA-ARPENAZ-10L-BLK",
@@ -21,7 +23,8 @@
     "handle": "hiking-backpack-10-l-arpenaz-50",
     "variant_id": "47838908252404",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "QUECHUA-ARPENAZ-10L-GRN",
@@ -29,7 +32,8 @@
     "handle": "hiking-backpack-10-l-arpenaz-50",
     "variant_id": "47838908285172",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "QUECHUA-ARPENAZ-10L-BGE",
@@ -37,7 +41,8 @@
     "handle": "hiking-backpack-10-l-arpenaz-50",
     "variant_id": "48343291527412",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "QUECHUA-TRAVEL100-10L-BLK",
@@ -45,7 +50,8 @@
     "handle": "travel-100-10l-foldable-pocket-backpack",
     "variant_id": "47837714972916",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "QUECHUA-TRAVEL100-10L-BLU",
@@ -53,7 +59,8 @@
     "handle": "travel-100-10l-foldable-pocket-backpack",
     "variant_id": "48556768428276",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "CORENGTH-AB-WHEEL-100-BLK",
@@ -61,7 +68,8 @@
     "handle": "weight-training-ab-wheel-100",
     "variant_id": "47823367241972",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "QUECHUA-FLASK100-08L-BLU",
@@ -69,7 +77,8 @@
     "handle": "0-8-l-ecozen-r-water-flask-100-with-screw-cap-for-hiking",
     "variant_id": "47839033327860",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "CORENGTH-HANDGRIP-11KG-YLW",
@@ -77,7 +86,8 @@
     "handle": "11-kg-light-resistance-weight-training-handgrip-yellow",
     "variant_id": "48035140763892",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 29.0
   },
   {
     "sellerSku": "CORENGTH-BAND-5KG-BLU",
@@ -85,7 +95,8 @@
     "handle": "weight-training-band-5-kg-blue-1",
     "variant_id": "48556794577140",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-68621979746548",
@@ -93,7 +104,8 @@
     "handle": "290-g-size-5-football-softball-x-light-orange",
     "variant_id": "68621979746548",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-68621967458548",
@@ -101,7 +113,8 @@
     "handle": "kids-football-shin-guards-with-support-sleeves-f500-blue",
     "variant_id": "68621967458548",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 100.0
   },
   {
     "sellerSku": "DEC-68621967491316",
@@ -109,7 +122,8 @@
     "handle": "kids-football-shin-guards-with-support-sleeves-f500-blue",
     "variant_id": "68621967491316",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 100.0
   },
   {
     "sellerSku": "DEC-47838990860532",
@@ -117,7 +131,8 @@
     "handle": "versatile-tennis-ball-all-court-pro-4-pack",
     "variant_id": "47838990860532",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-46433657061620",
@@ -125,7 +140,8 @@
     "handle": "versatile-training-tennis-ball-all-court-pro-4-pack",
     "variant_id": "46433657061620",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-68622769258740",
@@ -133,7 +149,8 @@
     "handle": "kiprun-warm-v2-adult-warm-running-headband",
     "variant_id": "68622769258740",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-68622769291508",
@@ -141,7 +158,8 @@
     "handle": "kiprun-warm-v2-adult-warm-running-headband",
     "variant_id": "68622769291508",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-68415144296692",
@@ -149,7 +167,8 @@
     "handle": "non-slip-weight-training-towel-burgundy",
     "variant_id": "68415144296692",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 139.0
   },
   {
     "sellerSku": "DEC-68415128862964",
@@ -157,7 +176,8 @@
     "handle": "adult-football-shin-guards-with-support-sleeves-f500-blue",
     "variant_id": "68415128862964",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 85.0
   },
   {
     "sellerSku": "DEC-68415124603124",
@@ -165,7 +185,8 @@
     "handle": "elastic-stretchy-braided-golf-belt",
     "variant_id": "68415124603124",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-68415124668660",
@@ -173,7 +194,8 @@
     "handle": "elastic-stretchy-braided-golf-belt",
     "variant_id": "68415124668660",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-68415095242996",
@@ -181,7 +203,8 @@
     "handle": "strength-training-handgrip-light-resistance-10kg-blue",
     "variant_id": "68415095242996",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-68415088328948",
@@ -189,7 +212,8 @@
     "handle": "pilates-medium-resistance-band-3-kg-sage-green",
     "variant_id": "68415088328948",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 159.0
   },
   {
     "sellerSku": "DEC-49409236533492",
@@ -197,7 +221,8 @@
     "handle": "mini-replica-ball-uefa-europa-league-26-27-size-1",
     "variant_id": "49409236533492",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-46433786003700",
@@ -205,7 +230,8 @@
     "handle": "9cm-foam-tennis-ball-tb100-twin-pack",
     "variant_id": "46433786003700",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-47837557096692",
@@ -213,7 +239,8 @@
     "handle": "size-5-basketball-essential-r100-yellow",
     "variant_id": "47837557096692",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-47838923817204",
@@ -221,7 +248,8 @@
     "handle": "kids-golf-glove-right-handed-100-white",
     "variant_id": "47838923817204",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-47830809018612",
@@ -229,7 +257,8 @@
     "handle": "adult-basketball-sleeve-e500-nba-los-angeles-lakers-black",
     "variant_id": "47830809018612",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-47830809051380",
@@ -237,7 +266,8 @@
     "handle": "adult-basketball-sleeve-e500-nba-los-angeles-lakers-black",
     "variant_id": "47830809051380",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-47839042502900",
@@ -245,7 +275,8 @@
     "handle": "plastic-cap-100-for-quechua-flask",
     "variant_id": "47839042502900",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-46433448231156",
@@ -253,7 +284,8 @@
     "handle": "7cm-foam-tennis-ball-tb100-twin-pack-blue",
     "variant_id": "46433448231156",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-46501007589620",
@@ -261,7 +293,8 @@
     "handle": "turnball-tennis-ball-speedball-ball",
     "variant_id": "46501007589620",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-46491307147508",
@@ -269,7 +302,8 @@
     "handle": "15cm-training-cones-6-pack-essential-orange",
     "variant_id": "46491307147508",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-47837896802548",
@@ -277,7 +311,8 @@
     "handle": "set-of-football-referee-cards-yellow-red",
     "variant_id": "47837896802548",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48902851559668",
@@ -285,7 +320,8 @@
     "handle": "yoga-strap-2-5-m",
     "variant_id": "48902851559668",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-48831378653428",
@@ -293,7 +329,8 @@
     "handle": "yoga-strap-2-5-m",
     "variant_id": "48831378653428",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-48831196561652",
@@ -301,7 +338,8 @@
     "handle": "microfibre-towel-for-swimming-size-m-60-x-80-cm-double-sided-blue-green",
     "variant_id": "48831196561652",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-47838951080180",
@@ -309,7 +347,8 @@
     "handle": "hygienic-water-bottle-1l",
     "variant_id": "47838951080180",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-67694420426996",
@@ -317,7 +356,8 @@
     "handle": "tp-100-tennis-wristband",
     "variant_id": "67694420426996",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-67694420459764",
@@ -325,7 +365,8 @@
     "handle": "tp-100-tennis-wristband",
     "variant_id": "67694420459764",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-48655625060596",
@@ -333,7 +374,8 @@
     "handle": "frame-mounted-bottle-cage-with-side-opening-for-a-380ml-bottle",
     "variant_id": "48655625060596",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-48556806177012",
@@ -341,7 +383,8 @@
     "handle": "volleyball-and-beach-volleyball-bv-crystal-blue",
     "variant_id": "48556806177012",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 109.0
   },
   {
     "sellerSku": "DEC-48556802932980",
@@ -349,7 +392,8 @@
     "handle": "turnball-speedball-fast-ball-yellow-rubber",
     "variant_id": "48556802932980",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48556793364724",
@@ -357,7 +401,8 @@
     "handle": "anti-fog-re-activator-for-swimming-goggles-and-swimming-pool-masks-1",
     "variant_id": "48556793364724",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-48556793299188",
@@ -365,7 +410,8 @@
     "handle": "tp-100-xl-tennis-wristband",
     "variant_id": "48556793299188",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48556793331956",
@@ -373,7 +419,8 @@
     "handle": "tp-100-xl-tennis-wristband",
     "variant_id": "48556793331956",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48556790120692",
@@ -381,7 +428,8 @@
     "handle": "vertical-pouch-molle-edc-size-s-x-access",
     "variant_id": "48556790120692",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48556784746740",
@@ -389,7 +437,8 @@
     "handle": "inline-skating-slalom-cones-10-pack-orange",
     "variant_id": "48556784746740",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48556775571700",
@@ -397,7 +446,8 @@
     "handle": "weight-training-bands-15kg-blue",
     "variant_id": "48556775571700",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-68471185375476",
@@ -405,7 +455,8 @@
     "handle": "kids-mid-leg-hiking-socks-hike-100-2-pairs-size-jr-8-to-sr-6-grey",
     "variant_id": "68471185375476",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 109.0
   },
   {
     "sellerSku": "DEC-46689428537588",
@@ -413,7 +464,8 @@
     "handle": "right-or-left-knee-strap-with-tightening",
     "variant_id": "46689428537588",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-49409170604276",
@@ -421,7 +473,8 @@
     "handle": "50-multi-purpose-whistle-and-orienteering-compass-orange",
     "variant_id": "49409170604276",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 109.0
   },
   {
     "sellerSku": "DEC-68415135678708",
@@ -429,7 +482,8 @@
     "handle": "unisex-running-hat",
     "variant_id": "68415135678708",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 119.0
   },
   {
     "sellerSku": "DEC-46689380303092",
@@ -437,7 +491,8 @@
     "handle": "right-or-left-level-1-ankle-support",
     "variant_id": "46689380303092",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48045777813748",
@@ -445,7 +500,8 @@
     "handle": "fitness-extra-low-resistance-fabric-glute-band-beige",
     "variant_id": "48045777813748",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-49408362938612",
@@ -453,7 +509,8 @@
     "handle": "5-cm-x-5-m-kinesiology-support-strap",
     "variant_id": "49408362938612",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48846319976692",
@@ -461,7 +518,8 @@
     "handle": "5-cm-x-5-m-kinesiology-support-strap",
     "variant_id": "48846319976692",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-47807066013940",
@@ -469,7 +527,8 @@
     "handle": "6-5-mm-comfort-fitness-mat-black",
     "variant_id": "47807066013940",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-46433703919860",
@@ -477,7 +536,8 @@
     "handle": "mid-sports-socks-white",
     "variant_id": "46433703919860",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-49409125581044",
@@ -485,7 +545,8 @@
     "handle": "golf-cap-mw500",
     "variant_id": "49409125581044",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-49409125613812",
@@ -493,7 +554,8 @@
     "handle": "golf-cap-mw500",
     "variant_id": "49409125613812",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-68640418332916",
@@ -501,7 +563,8 @@
     "handle": "5-cm-x-5-m-kinesiology-support-strap",
     "variant_id": "68640418332916",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-49409125646580",
@@ -509,7 +572,8 @@
     "handle": "golf-cap-mw500",
     "variant_id": "49409125646580",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-48556780224756",
@@ -517,7 +581,8 @@
     "handle": "young-girls-swimming-1-piece-swimsuit-100-viki-pink",
     "variant_id": "48556780224756",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 169.0
   },
   {
     "sellerSku": "DEC-68415098847476",
@@ -525,7 +590,8 @@
     "handle": "kids-breathable-kiprun-run-500-running-cap",
     "variant_id": "68415098847476",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48343261970676",
@@ -533,7 +599,8 @@
     "handle": "girls-multisport-breathable-t-shirt",
     "variant_id": "48343261970676",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 189.0
   },
   {
     "sellerSku": "DEC-48343262003444",
@@ -541,7 +608,8 @@
     "handle": "girls-multisport-breathable-t-shirt",
     "variant_id": "48343262003444",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 189.0
   },
   {
     "sellerSku": "DEC-48045785907444",
@@ -549,7 +617,8 @@
     "handle": "comfy-grippy-fitness-mat-black",
     "variant_id": "48045785907444",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 69.0
   },
   {
     "sellerSku": "DEC-48045791052020",
@@ -557,7 +626,8 @@
     "handle": "manual-pump-tiflate-for-armbands-and-nabaiji-floats",
     "variant_id": "48045791052020",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48045788102900",
@@ -565,7 +635,8 @@
     "handle": "kids-unisex-plain-synthetic-t-shirt",
     "variant_id": "48045788102900",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48045788135668",
@@ -573,7 +644,8 @@
     "handle": "kids-unisex-plain-synthetic-t-shirt",
     "variant_id": "48045788135668",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48045778960628",
@@ -581,7 +653,8 @@
     "handle": "whistle-lanyard-black",
     "variant_id": "48045778960628",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-48035204399348",
@@ -589,7 +662,8 @@
     "handle": "kids-basketball-shirt-tank-100-navy-blue",
     "variant_id": "48035204399348",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035204432116",
@@ -597,7 +671,8 @@
     "handle": "kids-basketball-shirt-tank-100-navy-blue",
     "variant_id": "48035204432116",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-68756287586548",
@@ -605,7 +680,8 @@
     "handle": "kids-16-cm-baby-tennis-ball-tb130-purple",
     "variant_id": "68756287586548",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48035192504564",
@@ -613,7 +689,8 @@
     "handle": "mens-womens-set-of-3-basketball-headbands",
     "variant_id": "48035192504564",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48035191062772",
@@ -621,7 +698,8 @@
     "handle": "womens-slim-fit-fitness-shorts-black",
     "variant_id": "48035191062772",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035191095540",
@@ -629,7 +707,8 @@
     "handle": "womens-slim-fit-fitness-shorts-black",
     "variant_id": "48035191095540",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035181691124",
@@ -637,7 +716,8 @@
     "handle": "mens-womens-sleeveless-basketball-shirt-tank-100-navy",
     "variant_id": "48035181691124",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035181723892",
@@ -645,7 +725,8 @@
     "handle": "mens-womens-sleeveless-basketball-shirt-tank-100-navy",
     "variant_id": "48035181723892",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035177791732",
@@ -653,7 +734,8 @@
     "handle": "quick-release-31-8-mm-seat-clamp",
     "variant_id": "48035177791732",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-48035155149044",
@@ -661,7 +743,8 @@
     "handle": "mens-short-sleeved-t-shirt-black",
     "variant_id": "48035155149044",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-48035155181812",
@@ -669,7 +752,8 @@
     "handle": "mens-short-sleeved-t-shirt-black",
     "variant_id": "48035155181812",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-48035152888052",
@@ -677,7 +761,8 @@
     "handle": "mens-womens-basketball-shorts-100-navy",
     "variant_id": "48035152888052",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035152920820",
@@ -685,7 +770,8 @@
     "handle": "mens-womens-basketball-shorts-100-navy",
     "variant_id": "48035152920820",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035129164020",
@@ -693,7 +779,8 @@
     "handle": "kids-tennis-shorts-essential-white",
     "variant_id": "48035129164020",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035129196788",
@@ -701,7 +788,8 @@
     "handle": "kids-tennis-shorts-essential-white",
     "variant_id": "48035129196788",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035104325876",
@@ -709,7 +797,8 @@
     "handle": "bottle-cage-500-pp-neon",
     "variant_id": "48035104325876",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48035097247988",
@@ -717,7 +806,8 @@
     "handle": "25-kg-medium-resistance-weight-training-handgrip-orange",
     "variant_id": "48035097247988",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 29.0
   },
   {
     "sellerSku": "DEC-48035061367028",
@@ -725,7 +815,8 @@
     "handle": "kids-swimming-armbands-30-kg-60-kg",
     "variant_id": "48035061367028",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48045775585524",
@@ -733,7 +824,8 @@
     "handle": "kids-swimming-armbands-30-kg-60-kg",
     "variant_id": "48045775585524",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 49.0
   },
   {
     "sellerSku": "DEC-68601557680372",
@@ -741,7 +833,8 @@
     "handle": "one-size-swimming-goggles-with-clear-lenses-ready-grey",
     "variant_id": "68601557680372",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 29.0
   },
   {
     "sellerSku": "DEC-48035051274484",
@@ -749,7 +842,8 @@
     "handle": "womens-running-shorts-black-run-100",
     "variant_id": "48035051274484",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 55.0
   },
   {
     "sellerSku": "DEC-48035051307252",
@@ -757,7 +851,8 @@
     "handle": "womens-running-shorts-black-run-100",
     "variant_id": "48035051307252",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 55.0
   },
   {
     "sellerSku": "DEC-48035050062068",
@@ -765,7 +860,8 @@
     "handle": "womens-short-sleeved-t-shirt-coolmax",
     "variant_id": "48035050062068",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48035050094836",
@@ -773,7 +869,8 @@
     "handle": "womens-short-sleeved-t-shirt-coolmax",
     "variant_id": "48035050094836",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48035039248628",
@@ -781,7 +878,8 @@
     "handle": "kids-basketball-shorts-sh100-dark-blue",
     "variant_id": "48035039248628",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035039281396",
@@ -789,7 +887,8 @@
     "handle": "kids-basketball-shorts-sh100-dark-blue",
     "variant_id": "48035039281396",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035038068980",
@@ -797,7 +896,8 @@
     "handle": "volleyball-vb100",
     "variant_id": "48035038068980",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-50533290705140",
@@ -805,7 +905,8 @@
     "handle": "rubber-mobility-and-massage-ball",
     "variant_id": "50533290705140",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-67826798919924",
@@ -813,7 +914,8 @@
     "handle": "pilates-elastic-resistance-band-2-kg-blue",
     "variant_id": "67826798919924",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48035025060084",
@@ -821,7 +923,8 @@
     "handle": "water-bottle-500-ml-transparent",
     "variant_id": "48035025060084",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 29.0
   },
   {
     "sellerSku": "DEC-48035016507636",
@@ -829,7 +932,8 @@
     "handle": "weight-training-bands-10-kg",
     "variant_id": "48035016507636",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 59.0
   },
   {
     "sellerSku": "DEC-48035010773236",
@@ -837,7 +941,8 @@
     "handle": "essential-football-training-flat-markers-10-pack-orange",
     "variant_id": "48035010773236",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 149.0
   },
   {
     "sellerSku": "DEC-48035008741620",
@@ -845,7 +950,8 @@
     "handle": "silicone-swimming-cap-form-one-size-unicorn",
     "variant_id": "48035008741620",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035008774388",
@@ -853,7 +959,8 @@
     "handle": "silicone-swimming-cap-form-one-size-unicorn",
     "variant_id": "48035008774388",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48035002188020",
@@ -861,7 +968,8 @@
     "handle": "mini-foam-ball-blue-purple",
     "variant_id": "48035002188020",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48034993996020",
@@ -869,7 +977,8 @@
     "handle": "womens-short-sleeved-t-shirt-black",
     "variant_id": "48034993996020",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48034994094324",
@@ -877,7 +986,8 @@
     "handle": "womens-short-sleeved-t-shirt-black",
     "variant_id": "48034994094324",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 79.0
   },
   {
     "sellerSku": "DEC-48034961326324",
@@ -885,7 +995,8 @@
     "handle": "womens-leggings-100-basic-black",
     "variant_id": "48034961326324",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48034961359092",
@@ -893,7 +1004,8 @@
     "handle": "womens-leggings-100-basic-black",
     "variant_id": "48034961359092",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 99.0
   },
   {
     "sellerSku": "DEC-48034959589620",
@@ -901,7 +1013,8 @@
     "handle": "womens-biking-shorts-basics-black",
     "variant_id": "48034959589620",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   },
   {
     "sellerSku": "DEC-48034959622388",
@@ -909,6 +1022,7 @@
     "handle": "womens-biking-shorts-basics-black",
     "variant_id": "48034959622388",
     "in_stock_qty": 15,
-    "active": true
+    "active": true,
+    "cost_ghs": 129.0
   }
 ]
