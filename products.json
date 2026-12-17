@@ -1339,5 +1339,680 @@
     "in_stock_qty": 15,
     "active": true,
     "cost_ghs": 159.0
+  },
+  {
+    "sellerSku": "DEC-47837758030068",
+    "name": "Combination Padlock - Black",
+    "handle": "combination-padlock-black",
+    "variant_id": "47837758030068",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-48034960310516",
+    "name": "Weight Training Wrist Strap",
+    "handle": "weight-training-wrist-strap-carbon-grey",
+    "variant_id": "48034960310516",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-47838994727156",
+    "name": "CAP TRUCKER GREEN WILD BOAR PATCH - Urban Green",
+    "handle": "cap-trucker-green-wild-boar-patch",
+    "variant_id": "47838994727156",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-68894853890292",
+    "name": "5 cm x 5 m Kinesiology Support Strap - Red",
+    "handle": "5-cm-x-5-m-kinesiology-support-strap",
+    "variant_id": "68894853890292",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-48343262101748",
+    "name": "Girls' Multisport Breathable T-Shirt - Begonia Pink",
+    "handle": "girls-multisport-breathable-t-shirt",
+    "variant_id": "48343262101748",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 189.0
+  },
+  {
+    "sellerSku": "DEC-48343262134516",
+    "name": "Girls' Multisport Breathable T-Shirt - Begonia Pink",
+    "handle": "girls-multisport-breathable-t-shirt",
+    "variant_id": "48343262134516",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 189.0
+  },
+  {
+    "sellerSku": "DEC-48045788168436",
+    "name": "Kids' Unisex Plain Synthetic T-Shirt - Smoked Black",
+    "handle": "kids-unisex-plain-synthetic-t-shirt",
+    "variant_id": "48045788168436",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-48045788201204",
+    "name": "Kids' Unisex Plain Synthetic T-Shirt - Smoked Black",
+    "handle": "kids-unisex-plain-synthetic-t-shirt",
+    "variant_id": "48045788201204",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-48045788233972",
+    "name": "Kids' Unisex Plain Synthetic T-Shirt - Smoked Black",
+    "handle": "kids-unisex-plain-synthetic-t-shirt",
+    "variant_id": "48045788233972",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-48045773258996",
+    "name": "Premium Weight Training Lifting Strap - Brown - Cappuccino Brown",
+    "handle": "premium-weight-training-lifting-strap-brown",
+    "variant_id": "48045773258996",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48045772603636",
+    "name": "Fitness Cap - Burgundy Purple",
+    "handle": "fitness-cap",
+    "variant_id": "48045772603636",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48045747208436",
+    "name": "Men\u2019s swimming training swim boxer, Plus black blue - Graphite Black",
+    "handle": "men-s-swimming-boxer-plus-black-blue",
+    "variant_id": "48045747208436",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48045747339508",
+    "name": "Men\u2019s swimming training swim boxer, Plus black blue - Graphite Black",
+    "handle": "men-s-swimming-boxer-plus-black-blue",
+    "variant_id": "48045747339508",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48045747372276",
+    "name": "Men\u2019s swimming training swim boxer, Plus black blue - Graphite Black",
+    "handle": "men-s-swimming-boxer-plus-black-blue",
+    "variant_id": "48045747372276",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-68415134499060",
+    "name": "Very High Resistance Fitness Fabric Band for Glutes - Steel Blue",
+    "handle": "very-high-resistance-fitness-fabric-band-for-glutes",
+    "variant_id": "68415134499060",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035223077108",
+    "name": "Women's short sleeve sports T-shirt, Shape - Carbon Grey",
+    "handle": "womens-short-sleeved-sports-t-shirt",
+    "variant_id": "48035223077108",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035223109876",
+    "name": "Women's short sleeve sports T-shirt, Shape - Carbon Grey",
+    "handle": "womens-short-sleeved-sports-t-shirt",
+    "variant_id": "48035223109876",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035223175412",
+    "name": "Women's short sleeve sports T-shirt, Shape - Carbon Grey",
+    "handle": "womens-short-sleeved-sports-t-shirt",
+    "variant_id": "48035223175412",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035199516916",
+    "name": "Boys\u2019 swim shorts, Swimshort - Indigo Blue",
+    "handle": "young-boys-swim-shorts-swimshort",
+    "variant_id": "48035199516916",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035198140660",
+    "name": "Weight Training Bands 30kg, orange - -",
+    "handle": "resistance-band-30-kg",
+    "variant_id": "48035198140660",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035193749748",
+    "name": "Men's Short-Sleeved Fitness T-Shirt - Silver Grey",
+    "handle": "mens-short-sleeved-fitness-t-shirt",
+    "variant_id": "48035193749748",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-48035191128308",
+    "name": "Women's Slim-Fit Fitness Shorts - Black - Smoked Black",
+    "handle": "womens-slim-fit-fitness-shorts-black",
+    "variant_id": "48035191128308",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48035191193844",
+    "name": "Women's Slim-Fit Fitness Shorts - Black - Smoked Black",
+    "handle": "womens-slim-fit-fitness-shorts-black",
+    "variant_id": "48035191193844",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48035143549172",
+    "name": "Pilates 4 kg Resistance Band - Black",
+    "handle": "pilates-4-kg-resistance-band-black",
+    "variant_id": "48035143549172",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035129229556",
+    "name": "Kids' Tennis Shorts Essential - White - Ultra White",
+    "handle": "kids-tennis-shorts-essential-white",
+    "variant_id": "48035129229556",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48035129262324",
+    "name": "Kids' Tennis Shorts Essential - White - Ultra White",
+    "handle": "kids-tennis-shorts-essential-white",
+    "variant_id": "48035129262324",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48035127296244",
+    "name": "Women's Running Tight Shorts - Kiprun Run 500 Comfort Black - Smoked Black",
+    "handle": "womens-running-tight-shorts-kiprun-run-500-comfort-black",
+    "variant_id": "48035127296244",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035127329012",
+    "name": "Women's Running Tight Shorts - Kiprun Run 500 Comfort Black - Smoked Black",
+    "handle": "womens-running-tight-shorts-kiprun-run-500-comfort-black",
+    "variant_id": "48035127329012",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035098820852",
+    "name": "Teen boys\u2019 recreational swimming boxer, Plus black - Graphite Black",
+    "handle": "teen-boys-swimming-boxer-100-plus-black",
+    "variant_id": "48035098820852",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 169.0
+  },
+  {
+    "sellerSku": "DEC-48035098853620",
+    "name": "Teen boys\u2019 recreational swimming boxer, Plus black - Graphite Black",
+    "handle": "teen-boys-swimming-boxer-100-plus-black",
+    "variant_id": "48035098853620",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 169.0
+  },
+  {
+    "sellerSku": "DEC-48035098886388",
+    "name": "Teen boys\u2019 recreational swimming boxer, Plus black - Graphite Black",
+    "handle": "teen-boys-swimming-boxer-100-plus-black",
+    "variant_id": "48035098886388",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 169.0
+  },
+  {
+    "sellerSku": "DEC-48035051340020",
+    "name": "Kiprun Run 100 Women's Running Shorts - Black",
+    "handle": "womens-running-shorts-black-run-100",
+    "variant_id": "48035051340020",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 55.0
+  },
+  {
+    "sellerSku": "DEC-48035051372788",
+    "name": "Kiprun Run 100 Women's Running Shorts - Black",
+    "handle": "womens-running-shorts-black-run-100",
+    "variant_id": "48035051372788",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 55.0
+  },
+  {
+    "sellerSku": "DEC-48831289622772",
+    "name": "Women's Short-Sleeved T-Shirt Coolmax - Ultra Black",
+    "handle": "womens-short-sleeved-t-shirt-coolmax",
+    "variant_id": "48831289622772",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035050127604",
+    "name": "Women's Short-Sleeved T-Shirt Coolmax - Ultra White",
+    "handle": "womens-short-sleeved-t-shirt-coolmax",
+    "variant_id": "48035050127604",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-48831289655540",
+    "name": "Women's Short-Sleeved T-Shirt Coolmax - Ultra Black",
+    "handle": "womens-short-sleeved-t-shirt-coolmax",
+    "variant_id": "48831289655540",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035049505012",
+    "name": "Pilates Resistance Band 3 kg - Burgundy - Grape Purple",
+    "handle": "pilates-resistance-band-3-kg-burgundy",
+    "variant_id": "48035049505012",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-68889636372724",
+    "name": "Pilates Elastic Resistance Band 2 kg - Blue - Green",
+    "handle": "pilates-elastic-resistance-band-2-kg-blue",
+    "variant_id": "68889636372724",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-48556809715956",
+    "name": "Category 3 rectangular sunglasses, Active 500 SQR - Graphite Black",
+    "handle": "category-3-rectangular-sunglasses-active-500-sqr",
+    "variant_id": "48556809715956",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48343373152500",
+    "name": "Category 3 rectangular sunglasses, Active 500 SQR - Coriander Brown",
+    "handle": "category-3-rectangular-sunglasses-active-500-sqr",
+    "variant_id": "48343373152500",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48034961457396",
+    "name": "Women\u2019s breathable classic sports leggings, black - Smoked Black",
+    "handle": "womens-leggings-100-basic-black",
+    "variant_id": "48034961457396",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48034959655156",
+    "name": "Women's Biking Shorts Basics - Black - Smoked Black",
+    "handle": "womens-biking-shorts-basics-black",
+    "variant_id": "48034959655156",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 129.0
+  },
+  {
+    "sellerSku": "DEC-48034959687924",
+    "name": "Women's Biking Shorts Basics - Black - Smoked Black",
+    "handle": "womens-biking-shorts-basics-black",
+    "variant_id": "48034959687924",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 129.0
+  },
+  {
+    "sellerSku": "DEC-48034959720692",
+    "name": "Women's Biking Shorts Basics - Black - Smoked Black",
+    "handle": "womens-biking-shorts-basics-black",
+    "variant_id": "48034959720692",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 129.0
+  },
+  {
+    "sellerSku": "DEC-68088017486068",
+    "name": "Women's V-Neck T-Shirt Coolmax - Colorless",
+    "handle": "womens-v-neck-t-shirt-coolmax",
+    "variant_id": "68088017486068",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48343367254260",
+    "name": "Women's V-Neck T-Shirt Coolmax - Ultra Black",
+    "handle": "womens-v-neck-t-shirt-coolmax",
+    "variant_id": "48343367254260",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48343367287028",
+    "name": "Women's V-Neck T-Shirt Coolmax - Ultra Black",
+    "handle": "womens-v-neck-t-shirt-coolmax",
+    "variant_id": "48343367287028",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48034940485876",
+    "name": "Women's Tennis Breathable Crew-Neck T-Shirt Dry - Ivory",
+    "handle": "womens-tennis-breathable-crew-neck-t-shirt-dry-ivory",
+    "variant_id": "48034940485876",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48034940518644",
+    "name": "Women's Tennis Breathable Crew-Neck T-Shirt Dry - Ivory",
+    "handle": "womens-tennis-breathable-crew-neck-t-shirt-dry-ivory",
+    "variant_id": "48034940518644",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48034940551412",
+    "name": "Women's Tennis Breathable Crew-Neck T-Shirt Dry - Ivory",
+    "handle": "womens-tennis-breathable-crew-neck-t-shirt-dry-ivory",
+    "variant_id": "48034940551412",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-47838954586356",
+    "name": "Quick-release cap 500 for the Quechua flask - Carbon Grey",
+    "handle": "quick-release-cap-500-for-the-quechua-flask",
+    "variant_id": "47838954586356",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-46433347469556",
+    "name": "Battery Head Torch - 80 lumen - ONNIGHT 100 - Black",
+    "handle": "80-lumen-battery-operated-head-lamp-black",
+    "variant_id": "46433347469556",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 169.0
+  },
+  {
+    "sellerSku": "DEC-47837800300788",
+    "name": "Men's Running Tight Shorts - Kiprun Run 100 Black - Smoked Black",
+    "handle": "men-s-running-tight-shorts-kiprun-run-100-black",
+    "variant_id": "47837800300788",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-68516524163316",
+    "name": "Tennis Cap TC 900 58 cm - Black",
+    "handle": "tennis-cap-tc-900-58-cm",
+    "variant_id": "68516524163316",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035113664756",
+    "name": "Fitness Medium-Resistance Fabric Band for Glutes - Dark Blue - Cobalt Blue",
+    "handle": "fitness-medium-resistance-fabric-band-for-glutes",
+    "variant_id": "48035113664756",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838891409652",
+    "name": "800 ml L Cycling Water Bottle SoftFlow - Black",
+    "handle": "800-ml-l-cycling-water-bottle-softflow-black",
+    "variant_id": "47838891409652",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 85.0
+  },
+  {
+    "sellerSku": "DEC-47837703045364",
+    "name": "Swimming goggles Size L Soft black blue tinted - Universal Blue",
+    "handle": "swimming-goggles-size-l-soft-black-blue-tinted",
+    "variant_id": "47837703045364",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035074244852",
+    "name": "Swimming goggles Size L Soft black blue tinted - Ash Blue",
+    "handle": "swimming-goggles-size-l-soft-black-blue-tinted",
+    "variant_id": "48035074244852",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-48035002679540",
+    "name": "Kids' Tennis T-Shirt Essential - Steel Blue",
+    "handle": "kids-tennis-t-shirt-essential-navy-blue",
+    "variant_id": "48035002679540",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035002712308",
+    "name": "Kids' Tennis T-Shirt Essential - Steel Blue",
+    "handle": "kids-tennis-t-shirt-essential-navy-blue",
+    "variant_id": "48035002712308",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48035002745076",
+    "name": "Kids' Tennis T-Shirt Essential - Steel Blue",
+    "handle": "kids-tennis-t-shirt-essential-navy-blue",
+    "variant_id": "48035002745076",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48034985705716",
+    "name": "Fabric Handlebar Bottle Cage - Black",
+    "handle": "fabric-handlebar-bottle-cage",
+    "variant_id": "48034985705716",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 85.0
+  },
+  {
+    "sellerSku": "DEC-47839017435380",
+    "name": "KIPRUN Men's and Women's smartphone and big phone running armband - Black",
+    "handle": "kiprun-men-s-and-women-s-smartphone-and-big-phone-running-armband",
+    "variant_id": "47839017435380",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-48343240442100",
+    "name": "KIPRUN Men's and Women's smartphone and big phone running armband - Foggy Blue",
+    "handle": "kiprun-men-s-and-women-s-smartphone-and-big-phone-running-armband",
+    "variant_id": "48343240442100",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47910577930484",
+    "name": "2XS, XS, S Small Fitness Gloves - Smoked Black",
+    "handle": "2xs-xs-s-small-fitness-gloves",
+    "variant_id": "47910577930484",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-49408883982580",
+    "name": "2XS, XS, S Small Fitness Gloves - Smoked Black",
+    "handle": "2xs-xs-s-small-fitness-gloves",
+    "variant_id": "49408883982580",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47889808097524",
+    "name": "Women's Fitness Cycling Shorts - Black",
+    "handle": "womens-fitness-cycling-shorts-ultra-black",
+    "variant_id": "47889808097524",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47889808130292",
+    "name": "Women's Fitness Cycling Shorts - Black",
+    "handle": "womens-fitness-cycling-shorts-ultra-black",
+    "variant_id": "47889808130292",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47889800593652",
+    "name": "KIPRUN run900 Mid-Calf Thick Running Socks - Smoked Black",
+    "handle": "kiprun-run900-mid-calf-thick-running-socks",
+    "variant_id": "47889800593652",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-47889800134900",
+    "name": "Men's Road Cycling Bibless Shorts Essential - Black - Smoked Black",
+    "handle": "mens-road-cycling-bibless-shorts-essential-black",
+    "variant_id": "47889800134900",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-47889800167668",
+    "name": "Men's Road Cycling Bibless Shorts Essential - Black - Smoked Black",
+    "handle": "mens-road-cycling-bibless-shorts-essential-black",
+    "variant_id": "47889800167668",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-47889800200436",
+    "name": "Men's Road Cycling Bibless Shorts Essential - Black - Smoked Black",
+    "handle": "mens-road-cycling-bibless-shorts-essential-black",
+    "variant_id": "47889800200436",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 199.0
+  },
+  {
+    "sellerSku": "DEC-68895318638836",
+    "name": "Accessories Lock with Key 100 - Grey - Blue",
+    "handle": "accessories-lock-with-key-100-grey",
+    "variant_id": "68895318638836",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 59.0
+  },
+  {
+    "sellerSku": "DEC-48313492209908",
+    "name": "650 ml M Cycling Water Bottle SoftFlow - Fluo Acid Yellow",
+    "handle": "650-ml-m-cycling-water-bottle-softflow",
+    "variant_id": "48313492209908",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 69.0
+  },
+  {
+    "sellerSku": "DEC-48846302871796",
+    "name": "650 ml M Cycling Water Bottle SoftFlow - Lavender Blue",
+    "handle": "650-ml-m-cycling-water-bottle-softflow",
+    "variant_id": "48846302871796",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 69.0
   }
 ]
