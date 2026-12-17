@@ -68,7 +68,7 @@
     "handle": "weight-training-ab-wheel-100",
     "variant_id": "47823367241972",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -104,7 +104,7 @@
     "handle": "290-g-size-5-football-softball-x-light-orange",
     "variant_id": "68621979746548",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -131,7 +131,7 @@
     "handle": "versatile-tennis-ball-all-court-pro-4-pack",
     "variant_id": "47838990860532",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 149.0
   },
   {
@@ -140,7 +140,7 @@
     "handle": "versatile-training-tennis-ball-all-court-pro-4-pack",
     "variant_id": "46433657061620",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 129.0
   },
   {
@@ -230,7 +230,7 @@
     "handle": "9cm-foam-tennis-ball-tb100-twin-pack",
     "variant_id": "46433786003700",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 59.0
   },
   {
@@ -239,7 +239,7 @@
     "handle": "size-5-basketball-essential-r100-yellow",
     "variant_id": "47837557096692",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -257,7 +257,7 @@
     "handle": "adult-basketball-sleeve-e500-nba-los-angeles-lakers-black",
     "variant_id": "47830809018612",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 169.0
   },
   {
@@ -266,7 +266,7 @@
     "handle": "adult-basketball-sleeve-e500-nba-los-angeles-lakers-black",
     "variant_id": "47830809051380",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 169.0
   },
   {
@@ -284,7 +284,7 @@
     "handle": "7cm-foam-tennis-ball-tb100-twin-pack-blue",
     "variant_id": "46433448231156",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 59.0
   },
   {
@@ -293,7 +293,7 @@
     "handle": "turnball-tennis-ball-speedball-ball",
     "variant_id": "46501007589620",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -302,7 +302,7 @@
     "handle": "15cm-training-cones-6-pack-essential-orange",
     "variant_id": "46491307147508",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 149.0
   },
   {
@@ -383,7 +383,7 @@
     "handle": "volleyball-and-beach-volleyball-bv-crystal-blue",
     "variant_id": "48556806177012",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 109.0
   },
   {
@@ -392,7 +392,7 @@
     "handle": "turnball-speedball-fast-ball-yellow-rubber",
     "variant_id": "48556802932980",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -437,7 +437,7 @@
     "handle": "inline-skating-slalom-cones-10-pack-orange",
     "variant_id": "48556784746740",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -527,7 +527,7 @@
     "handle": "6-5-mm-comfort-fitness-mat-black",
     "variant_id": "47807066013940",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -617,7 +617,7 @@
     "handle": "comfy-grippy-fitness-mat-black",
     "variant_id": "48045785907444",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 69.0
   },
   {
@@ -662,7 +662,7 @@
     "handle": "kids-basketball-shirt-tank-100-navy-blue",
     "variant_id": "48035204399348",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -671,7 +671,7 @@
     "handle": "kids-basketball-shirt-tank-100-navy-blue",
     "variant_id": "48035204432116",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -680,7 +680,7 @@
     "handle": "kids-16-cm-baby-tennis-ball-tb130-purple",
     "variant_id": "68756287586548",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 79.0
   },
   {
@@ -689,7 +689,7 @@
     "handle": "mens-womens-set-of-3-basketball-headbands",
     "variant_id": "48035192504564",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 79.0
   },
   {
@@ -716,7 +716,7 @@
     "handle": "mens-womens-sleeveless-basketball-shirt-tank-100-navy",
     "variant_id": "48035181691124",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -725,7 +725,7 @@
     "handle": "mens-womens-sleeveless-basketball-shirt-tank-100-navy",
     "variant_id": "48035181723892",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -761,7 +761,7 @@
     "handle": "mens-womens-basketball-shorts-100-navy",
     "variant_id": "48035152888052",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -770,7 +770,7 @@
     "handle": "mens-womens-basketball-shorts-100-navy",
     "variant_id": "48035152920820",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -878,7 +878,7 @@
     "handle": "kids-basketball-shorts-sh100-dark-blue",
     "variant_id": "48035039248628",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -887,7 +887,7 @@
     "handle": "kids-basketball-shorts-sh100-dark-blue",
     "variant_id": "48035039281396",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -896,7 +896,7 @@
     "handle": "volleyball-vb100",
     "variant_id": "48035038068980",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 149.0
   },
   {
@@ -941,7 +941,7 @@
     "handle": "essential-football-training-flat-markers-10-pack-orange",
     "variant_id": "48035010773236",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 149.0
   },
   {
