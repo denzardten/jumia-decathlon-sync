@@ -1024,5 +1024,320 @@
     "in_stock_qty": 15,
     "active": true,
     "cost_ghs": 129.0
+  },
+  {
+    "sellerSku": "DEC-47838978179316",
+    "name": "Commute 100 3 L Ripstop belt bag - Lunar Beige",
+    "handle": "2-l-bumbag-travel",
+    "variant_id": "47838978179316",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838976671988",
+    "name": "Tennis Cap TC 100 - Black",
+    "handle": "tennis-cap-tc-100-black",
+    "variant_id": "47838976671988",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-49408780173556",
+    "name": "1 L aluminium (100% recycled) water bottle with snap-on cap - Apricot Orange",
+    "handle": "1-l-aluminium-flask-500-with-quick-release-cap-for-hiking",
+    "variant_id": "49408780173556",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838886822132",
+    "name": "Girl's Capris 100 Gym Black",
+    "handle": "100-girls-gym-cropped-bottoms-black",
+    "variant_id": "47838886822132",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 29.0
+  },
+  {
+    "sellerSku": "DEC-47838886691060",
+    "name": "Boy's gym short sleeve T-shirt 100 white - Ultra White",
+    "handle": "100-boys-short-sleeved-gym-t-shirt",
+    "variant_id": "47838886691060",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 29.0
+  },
+  {
+    "sellerSku": "DEC-47839006916852",
+    "name": "Kids\u2019 hiking cap, MH100 - Ochre",
+    "handle": "kids-hiking-cap-mh100",
+    "variant_id": "47839006916852",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47839000822004",
+    "name": "Kids\u2019 hiking cap MH100, 7-15 years - Cotton White",
+    "handle": "kids-hiking-cap-mh100-7-15-years",
+    "variant_id": "47839000822004",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 49.0
+  },
+  {
+    "sellerSku": "DEC-47838999609588",
+    "name": "Kids' Skipping Rope - Light Pink",
+    "handle": "kids-skipping-rope",
+    "variant_id": "47838999609588",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 29.0
+  },
+  {
+    "sellerSku": "DEC-47839033295092",
+    "name": "0.5 L Kids\u2019 Ecozen\u00ae Water Flask 500 with instant cap, pipette & straw for hiking",
+    "handle": "0-5-l-kids-ecozen-r-water-flask-500-with-instant-cap-pipette-and-straw-for-hiking",
+    "variant_id": "47839033295092",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 169.0
+  },
+  {
+    "sellerSku": "DEC-47910600605940",
+    "name": "0.5 L Kids\u2019 Ecozen\u00ae Water Flask 500 with instant cap, pipette & straw for hiking - Old Pink",
+    "handle": "0-5-l-kids-ecozen-r-water-flask-500-with-instant-cap-pipette-and-straw-for-hiking",
+    "variant_id": "47910600605940",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47838975787252",
+    "name": "Road 100 Cycling Gloves - Black",
+    "handle": "road-100-cycling-gloves",
+    "variant_id": "47838975787252",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838975820020",
+    "name": "Road 100 Cycling Gloves - Black",
+    "handle": "road-100-cycling-gloves",
+    "variant_id": "47838975820020",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-48556821119220",
+    "name": "Unisex smartphone running belt, size 2 - Foggy Blue",
+    "handle": "men-s-and-women-s-running-smartphone-belt-kiprun-basic-2",
+    "variant_id": "48556821119220",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47842583052532",
+    "name": "Black Plastic Whistle",
+    "handle": "black-plastic-whistle",
+    "variant_id": "47842583052532",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 29.0
+  },
+  {
+    "sellerSku": "DEC-47842578858228",
+    "name": "Low sports socks, 3-pair pack, RS 500 - Ultra White",
+    "handle": "low-sports-socks-tri-pack-rs-500",
+    "variant_id": "47842578858228",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47842578923764",
+    "name": "Low sports socks, 3-pair pack, RS 500 - Ultra White",
+    "handle": "low-sports-socks-tri-pack-rs-500",
+    "variant_id": "47842578923764",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47842570862836",
+    "name": "Mid-High Sports Socks Tri-Pack RS 500 - Ultra White",
+    "handle": "mid-high-sports-socks-tri-pack-rs-500",
+    "variant_id": "47842570862836",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47842570895604",
+    "name": "Mid-High Sports Socks Tri-Pack RS 500 - Black",
+    "handle": "mid-high-sports-socks-tri-pack-rs-500",
+    "variant_id": "47842570895604",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838899241204",
+    "name": "Dynamo Head Torch - 15 lumens - HLD100 Dynovation - Brick Red",
+    "handle": "dynamo-head-torch-15-lumens-hld100-dynovation",
+    "variant_id": "47838899241204",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 79.0
+  },
+  {
+    "sellerSku": "DEC-47838899077364",
+    "name": "Weight Training Band 15 kg - Green - Turquoise",
+    "handle": "weight-training-band-15-kg-green",
+    "variant_id": "47838899077364",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 159.0
+  },
+  {
+    "sellerSku": "DEC-47838892589300",
+    "name": "Pool Waterproof Pouch 3L - Blue White - Cotton White",
+    "handle": "pool-waterproof-pouch-3l-blue-white",
+    "variant_id": "47838892589300",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47838889902324",
+    "name": "Tennis headband, TB 100 - Ultra White",
+    "handle": "tb-100-tennis-headband",
+    "variant_id": "47838889902324",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 59.0
+  },
+  {
+    "sellerSku": "DEC-47838889935092",
+    "name": "Tennis headband, TB 100 - Black",
+    "handle": "tb-100-tennis-headband",
+    "variant_id": "47838889935092",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 29.0
+  },
+  {
+    "sellerSku": "DEC-47839057150196",
+    "name": "Hiking cap, HIKE 500 - Asphalt Blue",
+    "handle": "hiking-cap-hike-500",
+    "variant_id": "47839057150196",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838875025652",
+    "name": "Watch strap BLACK A300s compatible",
+    "handle": "watch-strap-black-a300s-compatible",
+    "variant_id": "47838875025652",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 49.0
+  },
+  {
+    "sellerSku": "DEC-47838874960116",
+    "name": "0.75 L aluminium (100% recycled) water bottle with screw-top cap - Sage Green",
+    "handle": "aluminium-flask-0-75-l-with-screw-cap-for-hiking",
+    "variant_id": "47838874960116",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47839053709556",
+    "name": "Men Women's V2 KIPRUN running headband - Smoked Black",
+    "handle": "men-women-s-v2-kiprun-running-headband",
+    "variant_id": "47839053709556",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-48035135095028",
+    "name": "Men Women's V2 KIPRUN running headband - Ultra White",
+    "handle": "men-women-s-v2-kiprun-running-headband",
+    "variant_id": "48035135095028",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47838866407668",
+    "name": "Running Socks KIPRUN Essential - Ultra White",
+    "handle": "white-running-socks-3-pack-run-100",
+    "variant_id": "47838866407668",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 69.0
+  },
+  {
+    "sellerSku": "DEC-47838866440436",
+    "name": "Running Socks KIPRUN Essential - Black",
+    "handle": "white-running-socks-3-pack-run-100",
+    "variant_id": "47838866440436",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 69.0
+  },
+  {
+    "sellerSku": "DEC-48654994276596",
+    "name": "0.4L Stainless Steel Isothermal Flask with Cup for Hiking - Eucalyptus Green",
+    "handle": "0-4-l-stainless-steel-isothermal-flask-with-cup-for-hiking",
+    "variant_id": "48654994276596",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
+  },
+  {
+    "sellerSku": "DEC-47838848942324",
+    "name": "Men's short-sleeved tennis polo shirt, Essential navy - Navy Blue",
+    "handle": "700-tennis-badminton-padel-table-tennis-and-squash-polo-shirt-navy",
+    "variant_id": "47838848942324",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 129.0
+  },
+  {
+    "sellerSku": "DEC-47839040798964",
+    "name": "Set of 2 pairs of Fine Mid Running Socks Run 500 White - Ultra White",
+    "handle": "pack-of-2-pairs-of-run500-fine-crew-running-socks",
+    "variant_id": "47839040798964",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47839040831732",
+    "name": "Set of 2 pairs of Fine Mid Running Socks Run 500 White - Ultra White",
+    "handle": "pack-of-2-pairs-of-run500-fine-crew-running-socks",
+    "variant_id": "47839040831732",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 149.0
+  },
+  {
+    "sellerSku": "DEC-47838965334260",
+    "name": "Weight Training Gloves - Black",
+    "handle": "weight-training-gloves-black",
+    "variant_id": "47838965334260",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 159.0
   }
 ]
