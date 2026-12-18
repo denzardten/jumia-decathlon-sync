@@ -154,11 +154,30 @@ def fetch_all_jumia_variations(headers):
                     variations[sku] = {
                         "id": v.get("id"),
                         "stock": v.get("stock"),
+                        "price": float((v.get("globalPrice") or {}).get("value") or 0),
                     }
         if data.get("isLastPage", True) or not data.get("nextToken"):
             break
         next_token = data["nextToken"]
     return variations
+
+
+def extract_variant_price(html, variant_id):
+    m_json = re.search(rf'"id"\s*:\s*{re.escape(str(variant_id))}\b.{{0,400}}?"price"\s*:\s*(\d+)', html, re.S)
+    if m_json:
+        return round(int(m_json.group(1)) / 100.0, 2)
+    m_meta = re.search(r'property="(?:og|product):price:amount"\s+content="([0-9.,]+)"', html)
+    if m_meta:
+        return float(m_meta.group(1).replace(",", ""))
+    return None
+
+
+def calc_target_jumia_price(cost_ghs):
+    min_p = (cost_ghs + 63.81) / 0.80
+    jp = float(int((min_p + 4) // 5 * 5))
+    if jp - min_p < 2:
+        jp += 5.0
+    return jp
 
 
 def check_junction_mall_stock(handle, variant_id, default_qty=15):
@@ -179,16 +198,18 @@ def check_junction_mall_stock(handle, variant_id, default_qty=15):
             if e.code == 429 and attempt < 2:
                 time.sleep(5 * (attempt + 1))
                 continue
-            return f"HTTP {e.code}", None
+            return f"HTTP {e.code}", None, None
         except Exception as e:
-            return f"Error: {e}", None
+            return f"Error: {e}", None, None
 
     if not html:
-        return "Empty response", None
+        return "Empty response", None, None
+
+    live_price = extract_variant_price(html, variant_id)
 
     m = re.search(r"<custom-store-pickup.*?</custom-store-pickup>", html, re.S)
     if not m:
-        return "No pickup block", None
+        return "No pickup block", None, live_price
 
     items = re.findall(
         r'<p class="store-availability-list__location">\s*(.*?)\s*</p>.*?'
@@ -201,13 +222,13 @@ def check_junction_mall_stock(handle, variant_id, default_qty=15):
             status = badge.strip()
             low = status.lower()
             if "out of stock" in low:
-                return status, 0
+                return status, 0, live_price
             m_left = re.search(r"(\d+)\s*left", low)
             if m_left:
-                return status, int(m_left.group(1))
-            return status, int(default_qty)
+                return status, int(m_left.group(1)), live_price
+            return status, int(default_qty), live_price
 
-    return "Not at Junction Mall", 0
+    return "Not at Junction Mall", 0, live_price
 
 
 def main():
@@ -230,6 +251,7 @@ def main():
     check_pending_orders(headers, cost_map)
 
     updates = []
+    price_updates = []
     errors = 0
     in_stock_cnt = 0
     alert_lines = []
@@ -238,10 +260,10 @@ def main():
             time.sleep(0.5)
         sku = item["sellerSku"]
         label = item.get("name", sku)
-        status_text, target_qty = check_junction_mall_stock(
+        status_text, target_qty, live_cost = check_junction_mall_stock(
             item["handle"], item["variant_id"], item.get("in_stock_qty", 15)
         )
-        print(f"{sku}: Junction Mall = '{status_text}' -> target = {target_qty}")
+        print(f"{sku}: Junction Mall = '{status_text}' -> target = {target_qty} | live_cost = {live_cost}")
         if target_qty is None:
             errors += 1
             alert_lines.append(f"⚠️ <b>{label}</b>: {status_text}")
@@ -260,6 +282,17 @@ def main():
                     "sellerSku": sku,
                     "stock": target_qty,
                 })
+            known_cost = float(item.get("cost_ghs") or 0)
+            if live_cost and known_cost > 0 and live_cost > known_cost:
+                new_jp = calc_target_jumia_price(live_cost)
+                cur_jp = jumia_vars[sku].get("price") or 0
+                if cur_jp < new_jp:
+                    price_updates.append({
+                        "id": jumia_vars[sku]["id"],
+                        "sellerSku": sku,
+                        "price": {"value": new_jp, "currency": "GHS"},
+                    })
+                    alert_lines.append(f"💰 <b>{label}</b>: Cost GHS {known_cost:.0f} → {live_cost:.0f} (Jumia → GHS {new_jp:.0f})")
 
     feed_summary = "No Jumia updates needed"
     if updates:
@@ -291,6 +324,22 @@ def main():
                     break
     else:
         print("No stock changes needed on Jumia.")
+
+    if price_updates:
+        print(f"Submitting {len(price_updates)} price increase update(s) to Jumia...")
+        p_payload = {"shopId": SHOP_ID, "products": price_updates}
+        p_req = urllib.request.Request(
+            "https://vendor-api.jumia.com/feeds/products/price",
+            data=json.dumps(p_payload).encode("utf-8"),
+            headers=headers,
+            method="POST",
+        )
+        with urllib.request.urlopen(p_req, timeout=20) as p_resp:
+            p_res = json.loads(p_resp.read().decode("utf-8"))
+        print("Price feed response:", p_res)
+        feed_summary += f" | Price updates: {len(price_updates)}"
+    else:
+        print("No price increases detected.")
 
     header = (
         f"🛍️ <b>Decathlon Junction Mall Stock Sync</b>\n"
