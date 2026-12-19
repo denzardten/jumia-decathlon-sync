@@ -173,7 +173,7 @@ def extract_variant_price(html, variant_id):
 
 
 def calc_target_jumia_price(cost_ghs):
-    min_p = (cost_ghs + 63.81) / 0.80
+    min_p = (cost_ghs + 88.81) / 0.80
     jp = float(int((min_p + 4) // 5 * 5))
     if jp - min_p < 2:
         jp += 5.0
