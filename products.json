@@ -2984,7 +2984,7 @@
     "handle": "5-l-insulated-lunchbox-500-with-1-l-plastic-food-storage-container-included",
     "variant_id": "47839060230388",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 199.0
   },
   {
@@ -2993,7 +2993,7 @@
     "handle": "5-l-insulated-lunchbox-500-with-1-l-plastic-food-storage-container-included",
     "variant_id": "49409192263924",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -3002,7 +3002,7 @@
     "handle": "isothermal-lunch-box-5-litres",
     "variant_id": "47839025070324",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -3110,7 +3110,7 @@
     "handle": "swimming-pull-buoy-light-500",
     "variant_id": "48838309249268",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 129.0
   },
   {
@@ -3137,7 +3137,7 @@
     "handle": "1-l-plastic-food-storage-container-with-lid",
     "variant_id": "68890085851380",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 169.0
   },
   {
@@ -3155,7 +3155,7 @@
     "handle": "pilates-ring-with-ergonomic-grip-black",
     "variant_id": "47837641408756",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 349.0
   },
   {
@@ -3227,7 +3227,7 @@
     "handle": "kids-skating-protective-gear-3-piece-set-100-series",
     "variant_id": "48215402742004",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 249.0
   },
   {
@@ -3236,7 +3236,7 @@
     "handle": "kids-skating-protective-gear-3-piece-set-100-series",
     "variant_id": "67694401159412",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 249.0
   },
   {
@@ -6782,7 +6782,7 @@
     "handle": "buoyancy-life-jacket-ba-50-newtons-sailing-club",
     "variant_id": "47839001673972",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 399.0
   },
   {
@@ -6899,7 +6899,7 @@
     "handle": "rechargeable-dynamo-camping-lamp-60-lumens-bl60",
     "variant_id": "47839016288500",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -6908,7 +6908,7 @@
     "handle": "rechargeable-dynamo-camping-lamp-60-lumens-bl60",
     "variant_id": "47839016321268",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 399.0
   },
   {
