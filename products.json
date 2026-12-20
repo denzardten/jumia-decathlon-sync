@@ -7090,5 +7090,23 @@
     "in_stock_qty": 15,
     "active": true,
     "cost_ghs": 299.0
+  },
+  {
+    "sellerSku": "DEC-48846382137588",
+    "name": "PU Waist bag Commute 900 3L - Smoked Black",
+    "handle": "waterproof-bumbag-with-2-pockets",
+    "variant_id": "48846382137588",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 249.0
+  },
+  {
+    "sellerSku": "DEC-47838968578292",
+    "name": "ONWalk One Pedometer Accelerometer - Black",
+    "handle": "onwalk-one-pedometer-accelerometer-black",
+    "variant_id": "47838968578292",
+    "in_stock_qty": 15,
+    "active": true,
+    "cost_ghs": 99.0
   }
 ]
