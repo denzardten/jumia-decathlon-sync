@@ -2,7 +2,7 @@ name: Decathlon Junction Mall Stock Sync
 
 on:
   schedule:
-    - cron: '23 * * * *' # Every hour at :23 (off-peak for reliable GitHub cron)
+    - cron: '23 */4 * * *' # Every 4 hours at :23 (stays within free Actions minutes)
   workflow_dispatch:     # Allow manual runs from GitHub UI/CLI
 
 jobs:

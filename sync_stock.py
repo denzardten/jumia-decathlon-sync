@@ -6,6 +6,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.mime.text import MIMEText
 
 CLIENT_ID = os.environ["JUMIA_CLIENT_ID"]
@@ -255,14 +256,23 @@ def main():
     errors = 0
     in_stock_cnt = 0
     alert_lines = []
-    for idx, item in enumerate(items):
-        if idx > 0:
-            time.sleep(0.5)
-        sku = item["sellerSku"]
-        label = item.get("name", sku)
+
+    def _check_one(item):
+        time.sleep(0.1)
         status_text, target_qty, live_cost = check_junction_mall_stock(
             item["handle"], item["variant_id"], item.get("in_stock_qty", 15)
         )
+        return item, status_text, target_qty, live_cost
+
+    results = []
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = [ex.submit(_check_one, item) for item in items]
+        for fut in as_completed(futs):
+            results.append(fut.result())
+
+    for item, status_text, target_qty, live_cost in results:
+        sku = item["sellerSku"]
+        label = item.get("name", sku)
         print(f"{sku}: Junction Mall = '{status_text}' -> target = {target_qty} | live_cost = {live_cost}")
         if target_qty is None:
             errors += 1
