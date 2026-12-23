@@ -626,7 +626,7 @@
     "handle": "manual-pump-tiflate-for-armbands-and-nabaiji-floats",
     "variant_id": "48045791052020",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -2498,7 +2498,7 @@
     "handle": "adult-boxing-shin-guard-100-ergo",
     "variant_id": "48035000320244",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -2507,7 +2507,7 @@
     "handle": "adult-boxing-shin-guard-100-ergo",
     "variant_id": "48035000353012",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -2516,7 +2516,7 @@
     "handle": "adult-boxing-shin-guard-100-ergo",
     "variant_id": "48035000385780",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 299.0
   },
   {
@@ -3371,7 +3371,7 @@
     "handle": "yellow-foam-noodle-118-cm",
     "variant_id": "48035134079220",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 49.0
   },
   {
@@ -3380,7 +3380,7 @@
     "handle": "yellow-foam-noodle-118-cm",
     "variant_id": "48831374622964",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 49.0
   },
   {
@@ -3389,7 +3389,7 @@
     "handle": "yellow-foam-noodle-118-cm",
     "variant_id": "48035134111988",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -3461,7 +3461,7 @@
     "handle": "right-handed-boomerang-with-a-good-return-and-soft-edge",
     "variant_id": "68601554108660",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -3506,7 +3506,7 @@
     "handle": "adult-kickboxing-shin-and-foot-guard-100-ergo",
     "variant_id": "48035056550132",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 349.0
   },
   {
@@ -5216,7 +5216,7 @@
     "handle": "right-handed-boomerang-with-a-good-return-and-soft-edge",
     "variant_id": "68965695783156",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
@@ -7259,7 +7259,7 @@
     "handle": "seat-post-27-2-mm-black",
     "variant_id": "48035159146740",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 449.0
   },
   {
@@ -7268,7 +7268,7 @@
     "handle": "right-handed-boomerang-with-a-good-return-and-soft-edge",
     "variant_id": "68990207066356",
     "in_stock_qty": 15,
-    "active": true,
+    "active": false,
     "cost_ghs": 99.0
   },
   {
